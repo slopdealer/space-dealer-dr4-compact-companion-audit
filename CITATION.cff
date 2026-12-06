@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this audit dataset or verification code, please cite AS-016."
+title: "Gaia DR4 vari_compact_companion Self-Contradiction Audit, 80 Hierarchical Triples, and Chromatic-Dilution Vetting of 28 ELL+SB1 Binaries (AS-016)"
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: "2026-12-07"
+license: CC-BY-4.0
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-compact-companion-audit"
+url: "https://slopdealer.com/research/papers/as-016/"
