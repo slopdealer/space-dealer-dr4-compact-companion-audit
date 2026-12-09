@@ -130,7 +130,7 @@ def main() -> None:
                 bad_hash += 1
     leak_tokens = ["C:" + chr(92) + "Users", "H:" + chr(92) + "Projects", "/opt/zkgolf", "Astro" + "Core", "GPU" + "ceratops", chr(8212)]
     leaks = 0
-    for fp in ROOT.rglob("*"):
+    for fp in [q for q in ROOT.rglob("*") if ".git" not in q.parts]:
         if fp.is_file() and fp.suffix in (".md", ".txt", ".json", ".cff", ".py") and fp.name != "verify_dr4_vcc_audit_bundle.py":
             txt = fp.read_text(encoding="utf-8", errors="ignore")
             for tok in leak_tokens:
