@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you use this audit dataset or verification code, please cite AS-016."
 title: "Contact-binary contamination, 94% turnover from DR3 and 80 triple candidates in the Gaia DR4 compact-companion table, with a colour-amplitude diagnostic (AS-016)"
 authors:
-  - family-names: Russell
-    given-names: Sean
+  - name: "Space Dealer"
     affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
 date-released: "2026-12-09"
 license: MIT
